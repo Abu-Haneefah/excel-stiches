@@ -57,8 +57,8 @@ const MeetMonsuroh: React.FC = () => {
             <p className="text-gray-700 mb-4 leading-relaxed">
               With over 5 years of experience in haute couture, Monsuroh has
               established herself as one of the most sought-after fashion
-              designers in the industry. Trained in **Paris and Milan**, she
-              brings European elegance to contemporary design.
+              designers in the industry. Trained in Nigeria, she brings African
+              elegance to contemporary design.
             </p>
 
             {/* Paragraph 2 */}
