@@ -39,7 +39,6 @@ const ConsultationSection: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log("Consultation Request Submitted");
-    // Add your form submission logic here
   };
 
   // Data for Studio Information

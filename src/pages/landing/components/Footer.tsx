@@ -137,7 +137,7 @@ const Footer: React.FC = () => {
               {/* Email */}
               <div className="flex items-center space-x-3">
                 <Mail className="w-4 h-4 text-orange-500 shrink-0" />
-                <p className="text-sm">hello@ariafashionstudio.com</p>
+                <p className="text-sm">hello@monsuroh2000.com</p>
               </div>
 
               {/* Hours */}
